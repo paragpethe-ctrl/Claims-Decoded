@@ -16,12 +16,12 @@ Question-bar hooks checked with `/ig-reel` hookscore. Attach your reference phot
 
 | Time | Beat | Who | Spoken (Hinglish) | On screen |
 |---|---|---|---|---|
-| 0–2.5 s | HOOK (myth) | Host | "Fire insurance matlab sirf aag ka bima, na?" | Question bar punches in |
-| 2.5–6.5 s | HOOK (bust) + TOPIC | Expert | "Nahi! Yahi galatfehmi aadha claim chhudwa deti hai." | Red "MYTH ✗" stamp; you raise one finger |
-| 6.5–10.5 s | EXPLANATION | Expert | "Ye building, machinery aur stock ka bima hai. Aag ke saath bijli, explosion, toofan, baadh, danga bhi cover." | 3-panel comic: what · which events · what to add |
-| 10.5–13 s | PAYOFF | Expert | "Ek policy, das se zyada khatre. Bas sum insured sahi rakho." | "1 POLICY = 10+ KHATRE" card, green tick, "SAVE" |
+| 0–2.5 s | HOOK (myth) | Host | "Fire insurance matlab sirf aag ka bima na?" | Question bar punches in |
+| 2.5–6.5 s | HOOK (bust) + TOPIC | Expert | "Nahi! Yahi galatfehmi claim chhudwa deti hai." | Red "MYTH ✗" stamp; you raise one finger |
+| 6.5–10.5 s | EXPLANATION | Expert | "Building, machinery, stock ka bima. Aag, bijli, explosion, toofan, baadh, danga, sab cover." | 3-panel comic: what · which events · what to add |
+| 10.5–13 s | PAYOFF | Expert | "Ek policy, das se zyada khatre." | "1 POLICY = 10+ KHATRE" card, green tick, "SAVE" |
 
-**Spoken words:** 38, which fits 13 seconds at a natural pace.
+**Spoken words:** 34 (15 in part 1, 19 in part 2), which fits 13 seconds at a natural pace.
 
 ### Part 1 of 2 (0 to 6.5 s): generate as a 7-second clip, trim to 6.5 s
 
@@ -50,8 +50,8 @@ ON-SCREEN CARD: the red stamp "MYTH ✗" at 2.5 s. Spell it exactly as written.
 CAPTIONS: word-by-word burned-in captions of the dialogue, bold white with the spoken word in yellow, lower middle, above the bottom 25 percent.
 
 DIALOGUE (natural lip-sync, starts on the very first frame, no silence):
-THE HOST (curious, clear Indian male voice, Hinglish): "Fire insurance matlab sirf aag ka bima, na?"
-THE EXPERT (confident, warm Indian male voice, Hinglish): "Nahi! Yahi galatfehmi aadha claim chhudwa deti hai."
+THE HOST (curious, clear Indian male voice, Hinglish): "Fire insurance matlab sirf aag ka bima na?"
+THE EXPERT (confident, warm Indian male voice, Hinglish): "Nahi! Yahi galatfehmi claim chhudwa deti hai."
 
 AUDIO: clean studio-grade voices; a deep bass hit on the very first word; a rising tension sting under THE EXPERT's 'Nahi!' that is still rising when the clip ends (it continues in part 2); subtle ambient foley; no music under the voice.
 ```
@@ -83,12 +83,12 @@ Spell every label and card exactly as written.
 CAPTIONS: word-by-word burned-in captions of the dialogue, bold white with the spoken word in yellow, lower middle, above the bottom 25 percent.
 
 DIALOGUE (natural lip-sync, starts on the very first frame, no silence):
-THE EXPERT (confident, warm Indian male voice, Hinglish): "Ye building, machinery aur stock ka bima hai. Aag ke saath bijli, explosion, toofan, baadh, danga bhi cover. Ek policy, das se zyada khatre. Bas sum insured sahi rakho."
+THE EXPERT (confident, warm Indian male voice, Hinglish): "Building, machinery, stock ka bima. Aag, bijli, explosion, toofan, baadh, danga, sab cover. Ek policy, das se zyada khatre."
 
 AUDIO: clean studio-grade voices; the rising tension sting continues from part 1 under the explanation; a whoosh on each panel; a bright 'ding' as the green tick lands on the question bar; subtle ambient foley; no music under the voice.
 ```
 
-**The rules behind it:** a standard fire policy insures buildings, machinery and stock against fire and listed allied perils, including lightning, explosion/implosion, aircraft damage, riot/strike/malicious damage, storm/flood/inundation, impact, subsidence/landslide, bursting of tanks and sprinkler leakage, which is more than 10 named perils. The claim is limited by the sum insured, and under-insurance cuts it in proportion. "Aadha claim chhudwa deti hai" refers to people not claiming for non-fire perils they are entitled to; it is a figure of speech, not a statistic.
+**The rules behind it:** a standard fire policy insures buildings, machinery and stock against fire and listed allied perils, including lightning, explosion/implosion, aircraft damage, riot/strike/malicious damage, storm/flood/inundation, impact, subsidence/landslide, bursting of tanks and sprinkler leakage, which is more than 10 named perils. The claim is limited by the sum insured, and under-insurance cuts it in proportion. The line about the misconception refers to people not claiming for non-fire perils they are entitled to.
 
 **Caption first line:** Stop! Your fire policy pays for 10+ disasters. Don't miss 1.
 
@@ -96,12 +96,12 @@ AUDIO: clean studio-grade voices; the rising tension sting continues from part 1
 
 | Time | Beat | Who | Spoken (Hinglish) | On screen |
 |---|---|---|---|---|
-| 0–2.5 s | HOOK (myth) | Host | "Hazard aur peril, dono ek hi cheez hain na?" | Question bar punches in |
-| 2.5–6.5 s | HOOK (bust) + TOPIC | Expert | "Bilkul nahi! Ye farak samjho, premium aur claim dono bachao." | Red "MYTH ✗" stamp; you raise one finger |
-| 6.5–10.5 s | EXPLANATION | Expert | "Peril matlab ghatna, jaise aag. Hazard matlab halaat, jaise dheeli wiring ya oily kapde." | Split screen: PERIL vs HAZARD |
-| 10.5–13 s | PAYOFF | Expert | "Policy ghatna ka paisa deti hai; halaat aap sudharo." | "PERIL = GHATNA · HAZARD = HALAAT" card, green tick, "SAVE" |
+| 0–2.5 s | HOOK (myth) | Host | "Hazard aur peril, ek hi cheez na?" | Question bar punches in |
+| 2.5–6.5 s | HOOK (bust) + TOPIC | Expert | "Bilkul nahi! Ye farak premium aur claim dono badalta hai." | Red "MYTH ✗" stamp; you raise one finger |
+| 6.5–10.5 s | EXPLANATION | Expert | "Peril yaani ghatna, jaise aag. Hazard yaani halaat, jaise dheeli wiring." | Split screen: PERIL vs HAZARD |
+| 10.5–13 s | PAYOFF | Expert | "Ghatna ka paisa policy degi, halaat aap sudharo." | "PERIL = GHATNA · HAZARD = HALAAT" card, green tick, "SAVE" |
 
-**Spoken words:** 37, which fits 13 seconds at a natural pace.
+**Spoken words:** 36 (17 in part 1, 19 in part 2), which fits 13 seconds at a natural pace.
 
 ### Part 1 of 2 (0 to 6.5 s): generate as a 7-second clip, trim to 6.5 s
 
@@ -130,8 +130,8 @@ ON-SCREEN CARD: the red stamp "MYTH ✗" at 2.5 s. Spell it exactly as written.
 CAPTIONS: word-by-word burned-in captions of the dialogue, bold white with the spoken word in yellow, lower middle, above the bottom 25 percent.
 
 DIALOGUE (natural lip-sync, starts on the very first frame, no silence):
-THE HOST (curious, clear Indian male voice, Hinglish): "Hazard aur peril, dono ek hi cheez hain na?"
-THE EXPERT (confident, warm Indian male voice, Hinglish): "Bilkul nahi! Ye farak samjho, premium aur claim dono bachao."
+THE HOST (curious, clear Indian male voice, Hinglish): "Hazard aur peril, ek hi cheez na?"
+THE EXPERT (confident, warm Indian male voice, Hinglish): "Bilkul nahi! Ye farak premium aur claim dono badalta hai."
 
 AUDIO: clean studio-grade voices; a deep bass hit on the very first word; a rising tension sting under THE EXPERT's 'Nahi!' that is still rising when the clip ends (it continues in part 2); subtle ambient foley; no music under the voice.
 ```
@@ -163,7 +163,7 @@ Spell every label and card exactly as written.
 CAPTIONS: word-by-word burned-in captions of the dialogue, bold white with the spoken word in yellow, lower middle, above the bottom 25 percent.
 
 DIALOGUE (natural lip-sync, starts on the very first frame, no silence):
-THE EXPERT (confident, warm Indian male voice, Hinglish): "Peril matlab ghatna, jaise aag. Hazard matlab halaat, jaise dheeli wiring ya oily kapde. Policy ghatna ka paisa deti hai; halaat aap sudharo."
+THE EXPERT (confident, warm Indian male voice, Hinglish): "Peril yaani ghatna, jaise aag. Hazard yaani halaat, jaise dheeli wiring. Ghatna ka paisa policy degi, halaat aap sudharo."
 
 AUDIO: clean studio-grade voices; the rising tension sting continues from part 1 under the explanation; a whoosh on each panel; a bright 'ding' as the green tick lands on the question bar; subtle ambient foley; no music under the voice.
 ```
